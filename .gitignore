@@ -1,41 +1,97 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
-
-# dependencies
-node_modules/
-
-# Expo
-.expo/
-dist/
-web-build/
-expo-env.d.ts
-
-# Native
-.kotlin/
-*.orig.*
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
-
-# Metro
-.metro-health-check*
-
-# debug
-npm-debug.*
-yarn-debug.*
-yarn-error.*
-
-# macOS
+# OSX
 .DS_Store
-*.pem
 
-# local env files
-.env*.local
+# Xcode
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata
+*.xccheckout
+*.moved-aside
+DerivedData
+*.hmap
+*.ipa
+*.xcuserstate
+project.xcworkspace
+ios/.xcode.env.local
 
-# typescript
-*.tsbuildinfo
+# Android
+*.apk
+*.aab
+*.unaligned.apk
+*.keystore
+!debug.keystore
+.gradle
+android/.gradle
+android/app/.cxx/
+android/app/build/
+android/build/
+local.properties
+*.iml
+.idea
+*.hprof
+.cxx/
+output.json
 
-# generated native folders
-/ios
-/android
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# React Native
+.expo
+.expo-shared
+dist/
+build/
+web-build/
+.expo-source-maps
+
+# CocoaPods
+ios/Pods
+ios/build/
+ios/.xcode.env.local
+
+# Fastlane
+*/fastlane/report.xml
+*/fastlane/Preview.html
+*/fastlane/screenshots
+*/fastlane/test_output
+
+# Bundle artifacts
+*.jsbundle
+
+# Testing
+coverage/
+.nyc_output
+
+# Environment
+.env
+.env.local
+.env.production
+.env.test
+
+# Logs
+*.log
+logs
+
+# Temporary
+tmp/
+temp/
+*.tmp
+
+# VSCode
+.vscode/
+.history/
+
+# JetBrains
+.idea/
+
+# Misc
+.AppleDouble
+.LSOverride
